@@ -1,0 +1,1 @@
+# vite-react-template-test-builds-time
